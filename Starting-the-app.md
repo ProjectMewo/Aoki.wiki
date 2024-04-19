@@ -36,5 +36,22 @@ This is the place you're redirected to, after a bunch of debugging fails. You de
 > [!CAUTION]
 > Again, make sure you have followed previous setup guides correctly. Those are what you need to run this, without any of them, Neko will not run.
 
+Check if there are any faults in your code. Try compiling by running:
+```bash
+$ wrangler dev
+```
 
+Debug accordingly, and if you added a package, try removing them and recompile. If it works, that's probably because the package is unusable with Workers. The sign of an unusable package can be seen by this behavior:
+
+<img src=https://i.imgur.com/cnghhRd.png>
+
+If it doesn't and it throws an issue about a certain file (if it's a command, the error will be prefixed with the command name), read the stack error and try to find the error source and cause. Run the command whatever times you wish, until you debug all the errors.
+
+When `wrangler dev` runs properly and throws no error, it's time to try the build script again, or just open a ngrok window yourself. Do:
+
+```bash
+$ ngrok http 8787
+```
+
+Finally, just follow the Start the app guide.
 
