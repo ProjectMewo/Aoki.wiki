@@ -14,10 +14,7 @@ Writing a Discord bot to make it utilize Interactions in a Discord-approved way 
 
 Because Discord mentioned the use of Cloudflare Workers, I checked them out, and indeed it is the only option usable for the intended scale of Neko. 3 seconds time window to initially respond to an interaction is not something that other servers can do, except Workers, which use **V8 Isolate**. You can read more about it on https://workers.cloudflare.dev.
 
-`discord.js` does not officially support `http` bots - or more like, they only provide you with typings in `@discordjs/core/http-only`. This yields the need for a package, as I'm not doing this from scratch. I first stumbled upon [`slash-create`](https://github.com/Snazzah/slash-create), but it had some compiling issues to use with Cloudflare Workers. [`yor.ts`](https://github.com/OreOreki/yor.ts) serves well for the time being, but with some hiccups that I have to work around them.
-
-> [!IMPORTANT]
-> I'm currently using [`yor.ts`](https://github.com/OreOreki/yor.ts), but that package is now **archived** and will not receive updates. I'm trying my best to try to circumvent this by migrating to another library.
+`discord.js` does not officially support `http` bots - or more like, they only provide you with typings in `@discordjs/core/http-only`. This yields the need for a package, as I'm not doing this from scratch. I first stumbled upon [`slash-create`](https://github.com/Snazzah/slash-create), but it had some compiling issues to use with Cloudflare Workers. If you're opting to write a bot working with this, use [slash-create](https://github.com/Snazzah/slash-create). It is up-to-date.
 
 Everything was rewritten to the new standards - it was all experiences all along - bug fixes, new commands, almost every single job you can think of, I did all of that for the span of 2-4 months. It was integrating a lot more things, because JS is a flexible language after all, so it could grow as one of the serverless bots with 60+ features feature-wise. More will *of course* be added and found, just wait for it.
 
