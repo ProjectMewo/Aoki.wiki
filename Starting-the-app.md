@@ -19,7 +19,11 @@ In the `General Information` tab, scroll down a little, you should see this fiel
 
 <img src=https://i.imgur.com/FmLxRUm.png>
 
-You'll be putting that URL from the `Forwarding` field to this modal. Now you should be able to understand why you can't use `localhost:8787` to work locally.
+You'll be putting that URL from the `Forwarding` field to this modal, ending it with `/interactions`. Now you should be able to understand why you can't use `localhost:8787/interactions` to work locally.
+
+> [!CAUTION]
+> Make sure your URL looks something like this:
+> `https://something-fancy.ngrok-free.app/interactions`
 
 Hit `Save changes`, and wait for Discord to approve your URL. If the terminal says `401 Unauthorized` twice, it is most likely because the information passed in the secret files are not consistent with your application.
 
