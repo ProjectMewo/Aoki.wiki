@@ -50,7 +50,7 @@ All the information you filled in upon creating a Worker must be reflected in th
 For example, if I have a Worker named `neko-testing`, and I want to use the same variables as `example.dev.vars`, with my D1 Database named `neko-testing-d1` (you can read more about how to set up a D1 Database [here](https://developers.cloudflare.com/d1/get-started/)), the file will look like this:
 ```
 name = "neko-testing"
-main = "./dist/main.js"
+main = "./src/main.js"
 compatibility_date = "2023-10-22"
 node_compat = true
 
