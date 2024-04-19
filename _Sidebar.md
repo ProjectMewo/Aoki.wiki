@@ -6,6 +6,7 @@
         - [How was this project founded?](https://github.com/NekoOfficial/Neko.cf/wiki/Introduction#how-was-this-project-founded)
         - [What did it take to rewrite everything?](https://github.com/NekoOfficial/Neko.cf/wiki/Introduction#what-did-it-take-to-rewrite-everything)
     - [What do I need before starting... for real?](https://github.com/NekoOfficial/Neko.cf/wiki/Introduction#what-do-i-need-to-know-before-starting-for-real)
+# Running the app
 - [Requirements](https://github.com/NekoOfficial/Neko.cf/wiki/Requirements)
     - [You must know these!](https://github.com/NekoOfficial/Neko.cf/wiki/Requirements#you-must-know-these)
     - [Okay, what do I need to actually run this?](https://github.com/NekoOfficial/Neko.cf/wiki/Requirements#okay-what-do-i-need-to-actually-run-this)
