@@ -14,7 +14,7 @@ But make sure you have these all set. Instructions to set all of these up will b
 - A **Discord Application** already set up
 - ...and some patience.
 
-This project will only use **4 Node.js packages**, with only 2 used for the bot and 2 for building the project. Don't worry about disk size.
+This project will only use **4 Node.js packages**, total size after compiling is roughly `1MB` and after compression is `199KB`. Don't worry about [Cloudflare Workers' 1MB after compression](https://developers.cloudflare.com/workers/platform/limits/#worker-size) limit.
 
 ## Node.js setup
 > [!IMPORTANT]
